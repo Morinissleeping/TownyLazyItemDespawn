@@ -1,0 +1,5 @@
+name: LazyItemDespawn
+version: "${project.version}"
+main: dev.lazyitemdespawn.LazyItemDespawn
+api-version: "1.21"
+description: Lets dropped items despawn in chunks that tick blocks but not entities.
